@@ -14995,6 +14995,17 @@
 "report": 1184231
 },
 {
+"date": "2026-09-06",
+"animal": "Bird",
+"status": "Deceased",
+"species": "Ovenbird",
+"genus": "Seiurus",
+"family": "Parulidae",
+"family_common": "New World Warblers",
+"source": "Public",
+"report": 1185038
+},
+{
 "date": "2026-09-09",
 "animal": "Bird",
 "status": "Alive",
