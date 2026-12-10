@@ -16139,6 +16139,17 @@
 "report": 1182929
 },
 {
+"date": "2026-10-14",
+"animal": "Bird",
+"status": "Alive",
+"species": "Mourning Dove",
+"genus": "Zenaida",
+"family": "Columbidae",
+"family_common": "Pigeons, Doves",
+"source": "Public",
+"report": 1185043
+},
+{
 "date": "2026-10-15",
 "animal": "Bird",
 "status": "Deceased",
