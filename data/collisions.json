@@ -15754,6 +15754,17 @@
 "report": 1181169
 },
 {
+"date": "2026-09-29",
+"animal": "Bird",
+"status": "Alive",
+"species": "Merlin",
+"genus": "Falco",
+"family": "Falconidae",
+"family_common": "Caracaras, Falcons",
+"source": "Public",
+"report": 1185046
+},
+{
 "date": "2026-09-30",
 "animal": "Bird",
 "status": "Deceased",
